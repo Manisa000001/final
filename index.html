@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Problem-3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind (Offline) -->
+    <script src="../tailwind-browser.js"></script>
+</head>
+
+
+<body class="bg-gray-200 flex justify-center mt-10">
+
+    <div class="bg-white w-[320px]">
+
+        <div class="bg-blue-500 text-white p-4 text-center">
+            CADT <br> Digital Technology
+        </div>
+
+        <div class="flex text-sm border-b">
+            <button class="p-2 w-full" onclick="about()">ℹ️ About</button>
+            <button class="p-2 w-full" onclick="program()">📘 Program</button>
+            <button class="p-2 w-full" onclick="contact()">📞 Contact</button>
+        </div>
+
+        <p id="info" class="p-3 text-sm">
+            Click a tab to see information.
+        </p>
+
+    </div>
+
+    <script>
+        function about() {
+            document.getElementById("info").innerText =
+            "CADT is a technology school in Cambodia.";
+        }
+
+        function program() {
+            document.getElementById("info").innerText =
+            "Cambodia Academy of Digital Technology -A leading tech education institution in Cambodia.";
+        }
+
+        function contact() {
+            document.getElementById("info").innerText =
+            "Email: info@cadt.edu.kh";
+        }
+    </script>
+
+</body>
+
+</html>
